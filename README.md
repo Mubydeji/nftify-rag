@@ -1,7 +1,8 @@
 # Nftify: Domain-Specific RAG Question-Answering System
 ### Grounded AI answers from a curated NFTI knowledge base
 
-![Python](https://img.shields.io/badge/Python-3.8+-blue)
+![CI](https://github.com/Mubydeji/nftify-rag/actions/workflows/ci.yml/badge.svg)
+![Python](https://img.shields.io/badge/Python-3.11+-blue)
 ![Gemini](https://img.shields.io/badge/Gemini-3.6%20Flash-orange)
 ![ChromaDB](https://img.shields.io/badge/ChromaDB-Vector%20DB-purple)
 ![License](https://img.shields.io/badge/License-MIT-green)
@@ -69,10 +70,30 @@ Retrieved chunks assembled into a structured prompt. Gemini 3.6 Flash generates 
 ## Project Structure
 
     nftify-rag/
-    ├── app.py                  # Full Streamlit application
-    ├── nfti_pages.jsonl        # Curated NFTI knowledge base
-    ├── requirements.txt        # Dependencies
+    ├── app.py                  # Streamlit application
+    ├── nftify/                 # Prompt, loading, retrieval and model client (shared with the evaluation)
+    ├── nftify_eval/            # 30 questions, rubric, scoring and runner
+    ├── tests/                  # Offline tests (no API key, no model download)
+    ├── nfti_pages.jsonl        # Knowledge base: public pages from natviewfoundation.org
+    ├── requirements.txt        # App dependencies
     └── README.md
+
+---
+
+## Evaluation
+
+Does Nftify answer correctly, and does it admit when the pages do not have the answer? The evaluation asks 30 questions: 22 that the indexed pages answer and 8 that they do not. The scoring rules are in `nftify_eval/RUBRIC.md` and were written before any run.
+
+Tests check the answer key against the pages (every required fact is on its gold page, and no term used to catch an invented answer appears in the pages). CI runs these tests, scans the history for secrets and checks that no AI tool is named as author. CI never calls the model.
+
+To run it, with your own key:
+
+    export GEMINI_API_KEY=your-key
+    make eval
+
+This saves every raw answer to `nftify_eval/results/<model>_<date>.json` with the model, date, prompt version, top-k and a checksum of the pages, then prints a summary and the answers that need a manual check.
+
+Status: questions, rubric and runner are done. Results are not published yet.
 
 ---
 

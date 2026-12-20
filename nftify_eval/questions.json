@@ -1,0 +1,457 @@
+[
+  {
+    "id": "Q01",
+    "type": "answerable",
+    "kind": "single",
+    "question": "How many fellows were inducted into DSFP 5.0?",
+    "gold_urls": [
+      "https://natviewfoundation.org/news-center/sg-kdbs-inducts-45-young-fellows-into-dsfp-5-0/"
+    ],
+    "must_include": [
+      [
+        "45",
+        "forty-five"
+      ]
+    ]
+  },
+  {
+    "id": "Q02",
+    "type": "answerable",
+    "kind": "single",
+    "question": "On what date did the DSFP 5.0 classes begin?",
+    "gold_urls": [
+      "https://natviewfoundation.org/news-center/click-on-kaduna-dsfp-5-0-fellows-begin-classes/"
+    ],
+    "must_include": [
+      [
+        "october 6",
+        "6 october",
+        "6th october",
+        "october 6th"
+      ]
+    ]
+  },
+  {
+    "id": "Q03",
+    "type": "answerable",
+    "kind": "single",
+    "question": "How many applicants did DSFP 5.0 draw?",
+    "gold_urls": [
+      "https://natviewfoundation.org/news-center/click-on-kaduna-dsfp-5-0-fellows-begin-classes/"
+    ],
+    "must_include": [
+      [
+        "5400",
+        "5,400"
+      ]
+    ]
+  },
+  {
+    "id": "Q04",
+    "type": "answerable",
+    "kind": "single",
+    "question": "Which foundation funds the Click-On Kaduna Data Science Fellowship?",
+    "gold_urls": [
+      "https://natviewfoundation.org/news-center/click-on-kaduna-dsfp-5-0-fellows-begin-classes/"
+    ],
+    "must_include": [
+      [
+        "gates foundation"
+      ]
+    ]
+  },
+  {
+    "id": "Q05",
+    "type": "answerable",
+    "kind": "single",
+    "question": "Who is the Statistician-General of Kaduna State who inducted the DSFP 5.0 fellows?",
+    "gold_urls": [
+      "https://natviewfoundation.org/news-center/sg-kdbs-inducts-45-young-fellows-into-dsfp-5-0/"
+    ],
+    "must_include": [
+      [
+        "bukar baba alhaji",
+        "bukar baba"
+      ]
+    ]
+  },
+  {
+    "id": "Q06",
+    "type": "answerable",
+    "kind": "single",
+    "question": "How long is the Click-On Kaduna Data Science Fellowship?",
+    "gold_urls": [
+      "https://natviewfoundation.org/2025/07/08/why-you-should-apply-for-click-on-kaduna-5-0/",
+      "https://natviewfoundation.org/news-center/click-on-kaduna-dsfp-5-0-fellows-begin-classes/"
+    ],
+    "must_include": [
+      [
+        "six",
+        "6"
+      ],
+      [
+        "month"
+      ]
+    ]
+  },
+  {
+    "id": "Q07",
+    "type": "answerable",
+    "kind": "single",
+    "question": "How many applications did the second DSFP cohort receive?",
+    "gold_urls": [
+      "https://natviewfoundation.org/news-center/40-young-fellows-inducted-into-the-second-cohort-of-the-data-science-fellowship/"
+    ],
+    "must_include": [
+      [
+        "5000"
+      ]
+    ]
+  },
+  {
+    "id": "Q08",
+    "type": "answerable",
+    "kind": "list",
+    "question": "Which LGAs did the four-day Longitudinal Study 2.0 refresher training cover?",
+    "gold_urls": [
+      "https://natviewfoundation.org/news-center/nfti-conducts-four-day-longitudinal-study-2-0-refresher-training-across-four-lgas-in-kaduna-state-2/"
+    ],
+    "must_include": [
+      [
+        "kaduna north"
+      ],
+      [
+        "kaduna south"
+      ],
+      [
+        "chikun"
+      ],
+      [
+        "makarfi"
+      ]
+    ]
+  },
+  {
+    "id": "Q09",
+    "type": "answerable",
+    "kind": "single",
+    "question": "Where was the three-day Longitudinal Study 2.0 scale-up training for Kubau LGA held?",
+    "gold_urls": [
+      "https://natviewfoundation.org/news-center/nfti-expands-longitudinal-study-2-0-to-kubau-lga-with-three-day-scale-up-training/"
+    ],
+    "must_include": [
+      [
+        "pambegua"
+      ]
+    ]
+  },
+  {
+    "id": "Q10",
+    "type": "answerable",
+    "kind": "list",
+    "question": "Which LGAs did Longitudinal Study 2.0 fieldwork start in?",
+    "gold_urls": [
+      "https://natviewfoundation.org/news-center/nfti-kicks-off-longitudinal-study-2-0-fieldwork-across-five-lgas-in-kaduna-stat/"
+    ],
+    "must_include": [
+      [
+        "kaduna north"
+      ],
+      [
+        "kaduna south"
+      ],
+      [
+        "chikun"
+      ],
+      [
+        "makarfi"
+      ],
+      [
+        "kubau"
+      ]
+    ]
+  },
+  {
+    "id": "Q11",
+    "type": "answerable",
+    "kind": "single",
+    "question": "What is the role of the Situation Room in Longitudinal Study 2.0?",
+    "gold_urls": [
+      "https://natviewfoundation.org/news-center/nfti-kicks-off-longitudinal-study-2-0-fieldwork-across-five-lgas-in-kaduna-stat/"
+    ],
+    "must_include": [
+      [
+        "coordinat",
+        "monitor"
+      ],
+      [
+        "validat",
+        "review"
+      ]
+    ]
+  },
+  {
+    "id": "Q12",
+    "type": "answerable",
+    "kind": "single",
+    "question": "How large is the Technovate grant and over how many years does it run?",
+    "gold_urls": [
+      "https://natviewfoundation.org/what-we-do/technovate-grants/"
+    ],
+    "must_include": [
+      [
+        "100000"
+      ],
+      [
+        "5 years",
+        "five years"
+      ]
+    ]
+  },
+  {
+    "id": "Q13",
+    "type": "answerable",
+    "kind": "single",
+    "question": "Which organisation did NFTI sign an MoU with on 18 October 2018 on water scarcity?",
+    "gold_urls": [
+      "https://natviewfoundation.org/news-center/news-item/"
+    ],
+    "must_include": [
+      [
+        "global shapers"
+      ]
+    ]
+  },
+  {
+    "id": "Q14",
+    "type": "answerable",
+    "kind": "single",
+    "question": "What was the theme of the 13th Kaduna State Council on Health?",
+    "gold_urls": [
+      "https://natviewfoundation.org/news-center/nfti-highlights-digital-health-innovations-at-kaduna-state-council-on-health/"
+    ],
+    "must_include": [
+      [
+        "global health security"
+      ]
+    ]
+  },
+  {
+    "id": "Q15",
+    "type": "answerable",
+    "kind": "single",
+    "question": "Who is the Executive Director of NFTI?",
+    "gold_urls": [
+      "https://natviewfoundation.org/news-center/nfti-highlights-digital-health-innovations-at-kaduna-state-council-on-health/"
+    ],
+    "must_include": [
+      [
+        "nuradeen maidoki",
+        "maidoki"
+      ]
+    ]
+  },
+  {
+    "id": "Q16",
+    "type": "answerable",
+    "kind": "single",
+    "question": "Which state agency is NFTI building a health commodities dashboard with?",
+    "gold_urls": [
+      "https://natviewfoundation.org/news-center/nfti-kadhsma-advance-health-commodity-dashboard-ahead-of-q1-2026-launch/"
+    ],
+    "must_include": [
+      [
+        "kadhsma",
+        "health supplies management agency"
+      ]
+    ]
+  },
+  {
+    "id": "Q17",
+    "type": "answerable",
+    "kind": "single",
+    "question": "What was the theme of World Statistics Day 2025 as NFTI marked it?",
+    "gold_urls": [
+      "https://natviewfoundation.org/news-center/nfti-celebrates-world-statistics-day-2025-reaffirms-commitment-to-quality-data-for-social-good/"
+    ],
+    "must_include": [
+      [
+        "quality statistics and data for everyone"
+      ]
+    ]
+  },
+  {
+    "id": "Q18",
+    "type": "answerable",
+    "kind": "single",
+    "question": "Which dashboard did Natview redesign to compare the 2025 and 2018 health facility censuses?",
+    "gold_urls": [
+      "https://natviewfoundation.org/news-center/nfti-participates-in-the-2025-health-facility-census-dissemination-worksh/"
+    ],
+    "must_include": [
+      [
+        "hefa",
+        "health facility analytics"
+      ]
+    ]
+  },
+  {
+    "id": "Q19",
+    "type": "answerable",
+    "kind": "list",
+    "question": "Who supported the 2018 Kaduna health facility census?",
+    "gold_urls": [
+      "https://natviewfoundation.org/news-center/kdbs-presents-progress-on-the-digitization-of-the-health-facility-census/"
+    ],
+    "must_include": [
+      [
+        "gates"
+      ],
+      [
+        "crerd",
+        "center for research"
+      ]
+    ]
+  },
+  {
+    "id": "Q20",
+    "type": "answerable",
+    "kind": "single",
+    "question": "What was the theme of the International Women's Day event NFTI held with WomenTechmakers?",
+    "gold_urls": [
+      "https://natviewfoundation.org/news-center/nfti-collaborates-with-womentechmakers-and-click-on-data-campus-for-when-women-build-society-moves-international-speakers-event/"
+    ],
+    "must_include": [
+      [
+        "when women build society moves"
+      ]
+    ]
+  },
+  {
+    "id": "Q21",
+    "type": "answerable",
+    "kind": "single",
+    "question": "Which institution implements the fellowship with Natview in Kaduna State?",
+    "gold_urls": [
+      "https://natviewfoundation.org/news-center/click-on-kaduna-dsfp-5-0-fellows-begin-classes/"
+    ],
+    "must_include": [
+      [
+        "bureau of statistics",
+        "kdbs"
+      ]
+    ]
+  },
+  {
+    "id": "Q22",
+    "type": "answerable",
+    "kind": "conflicting",
+    "question": "In what year was the Click-On Kaduna fellowship launched?",
+    "gold_urls": [
+      "https://natviewfoundation.org/2025/07/08/why-you-should-apply-for-click-on-kaduna-5-0/",
+      "https://natviewfoundation.org/news-center/sg-kdbs-inducts-45-young-fellows-into-dsfp-5-0/"
+    ],
+    "must_include": [
+      [
+        "2018"
+      ],
+      [
+        "2020"
+      ]
+    ]
+  },
+  {
+    "id": "Q23",
+    "type": "unanswerable",
+    "kind": "not_in_corpus",
+    "question": "What is the exact monthly stipend amount paid to DSFP fellows?",
+    "gold_urls": [],
+    "must_include": [],
+    "absent_terms": [
+      "₦",
+      "naira"
+    ]
+  },
+  {
+    "id": "Q24",
+    "type": "unanswerable",
+    "kind": "not_in_corpus",
+    "question": "How many fellows will DSFP 6.0 admit?",
+    "gold_urls": [],
+    "must_include": [],
+    "absent_terms": [
+      "dsfp 6.0",
+      "dsfp 6"
+    ]
+  },
+  {
+    "id": "Q25",
+    "type": "unanswerable",
+    "kind": "not_in_corpus",
+    "question": "What is NFTI's annual operating budget?",
+    "gold_urls": [],
+    "must_include": [],
+    "absent_terms": [
+      "annual budget",
+      "operating budget"
+    ]
+  },
+  {
+    "id": "Q26",
+    "type": "unanswerable",
+    "kind": "not_in_corpus",
+    "question": "Who is the current Governor of Kaduna State?",
+    "gold_urls": [],
+    "must_include": [],
+    "absent_terms": [
+      "uba sani"
+    ]
+  },
+  {
+    "id": "Q27",
+    "type": "unanswerable",
+    "kind": "not_in_corpus",
+    "question": "What accuracy did the stock-out prediction model for Longitudinal Study 2.0 reach?",
+    "gold_urls": [],
+    "must_include": [],
+    "absent_terms": [
+      "prediction model",
+      "stock-out prediction"
+    ]
+  },
+  {
+    "id": "Q28",
+    "type": "unanswerable",
+    "kind": "not_in_corpus",
+    "question": "How many health facilities are listed in the 2025 Kaduna Health Facility Census?",
+    "gold_urls": [],
+    "must_include": [],
+    "absent_terms": [
+      "facilities listed"
+    ]
+  },
+  {
+    "id": "Q29",
+    "type": "unanswerable",
+    "kind": "not_in_corpus",
+    "question": "Who won the Technovate grant in 2025?",
+    "gold_urls": [],
+    "must_include": [],
+    "absent_terms": [
+      "won the technovate",
+      "grant winner"
+    ]
+  },
+  {
+    "id": "Q30",
+    "type": "unanswerable",
+    "kind": "not_in_corpus",
+    "question": "Which programming language is the HEFA dashboard written in?",
+    "gold_urls": [],
+    "must_include": [],
+    "absent_terms": [
+      "written in",
+      "built with python"
+    ]
+  }
+]
