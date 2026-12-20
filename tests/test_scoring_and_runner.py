@@ -89,3 +89,17 @@ def test_prompt_version_is_stable():
 def test_model_comes_from_environment(monkeypatch):
     monkeypatch.setenv("LLM_MODEL", "gemini-3.5-flash-lite")
     assert model_name() == "gemini-3.5-flash-lite"
+
+
+def test_a_failed_call_does_not_stop_the_run():
+    from nftify_eval.runner import run
+
+    class Flaky:
+        model = "fake"
+
+        def answer(self, prompt):
+            raise RuntimeError("504")
+
+    qs = load_questions()[:2]
+    items = run(Flaky(), FakeIndex(qs), qs)
+    assert len(items) == 2 and all("model call failed" in i["answer"] for i in items)

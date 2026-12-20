@@ -31,7 +31,10 @@ def run(client, index, questions, top_k=DEFAULT_TOP_K):
     items = []
     for q in questions:
         results = index.retrieve(q["question"], n_results=top_k)
-        answer = client.answer(build_prompt(q["question"], results))
+        try:
+            answer = client.answer(build_prompt(q["question"], results))
+        except Exception as e:  # keep going; the failure is recorded and scored as a non-answer
+            answer = f"[model call failed: {type(e).__name__}]"
         metas = (results.get("metadatas") or [[]])[0]
         items.append({
             **q,

@@ -3,7 +3,7 @@ import os
 import time
 
 DEFAULT_MODEL = "gemini-3.6-flash"  # override with LLM_MODEL
-RETRY_CODES = {429, 500, 502, 503}  # not 504: a call that timed out once will time out again
+RETRY_CODES = {429, 500, 502, 503, 504}
 
 
 def model_name():
