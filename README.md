@@ -2,7 +2,7 @@
 ### Grounded AI answers from a curated NFTI knowledge base
 
 ![Python](https://img.shields.io/badge/Python-3.8+-blue)
-![Gemini](https://img.shields.io/badge/Gemini-2.5%20Flash-orange)
+![Gemini](https://img.shields.io/badge/Gemini-3.6%20Flash-orange)
 ![ChromaDB](https://img.shields.io/badge/ChromaDB-Vector%20DB-purple)
 ![License](https://img.shields.io/badge/License-MIT-green)
 ![Status](https://img.shields.io/badge/Status-Live-brightgreen)
@@ -41,7 +41,7 @@ Nftify fixes this by grounding every answer in a verified, domain-specific knowl
         ↓ Top-K semantic retrieval
     Context Assembly
         ↓ Retrieved chunks + metadata
-    Gemini 2.5 Flash
+    Gemini 3.6 Flash
         ↓ Grounded generation
     Answer + Sources
 
@@ -62,7 +62,7 @@ Sentence Transformers (all-MiniLM-L6-v2) for dense vector embeddings. ChromaDB f
 Semantic similarity search returns top-K most relevant chunks. Adjustable retrieval size (3–8 sources) via UI slider.
 
 **5. Generation**
-Retrieved chunks assembled into a structured prompt. Gemini 2.5 Flash generates a grounded, source-aware answer. Model instructed to acknowledge gaps rather than hallucinate.
+Retrieved chunks assembled into a structured prompt. Gemini 3.6 Flash generates a grounded, source-aware answer. Model instructed to acknowledge gaps rather than hallucinate.
 
 ---
 
@@ -98,7 +98,7 @@ Answers often span chunk boundaries. 150-character overlap ensures no key senten
 |---|---|
 | Python | Core language |
 | Streamlit | UI and deployment |
-| Gemini 2.5 Flash | Answer generation |
+| Gemini 3.6 Flash | Answer generation |
 | Sentence Transformers | Query and document embeddings |
 | ChromaDB | Vector storage and retrieval |
 | LangChain Text Splitters | Recursive chunking |

@@ -7,6 +7,7 @@ from pathlib import Path
 import streamlit as st
 from google import genai
 from google.genai import errors as genai_errors
+from google.genai import types as genai_types
 from langchain_text_splitters import RecursiveCharacterTextSplitter
 
 # Optional imports for retrieval
@@ -312,12 +313,27 @@ User question:
 """.strip()
 
 
+DEFAULT_MODEL = "gemini-3.6-flash"  # override with the LLM_MODEL secret or environment variable
+
+
 def generate_answer(client, query: str, results: dict) -> str:
     prompt = build_prompt(query, results)
-    response = client.models.generate_content(
-        model="gemini-2.5-flash",
-        contents=prompt,
-    )
+    model = st.secrets.get("LLM_MODEL", os.getenv("LLM_MODEL")) or DEFAULT_MODEL
+    # Answers from retrieved text need little reasoning, so keep it low for speed.
+    # If the model rejects that setting, try again without it.
+    try:
+        response = client.models.generate_content(
+            model=model,
+            contents=prompt,
+            config=genai_types.GenerateContentConfig(
+                thinking_config=genai_types.ThinkingConfig(thinking_level="LOW")
+            ),
+        )
+    except genai_errors.ClientError as e:
+        if e.code == 400 and "thinking" in str(e).lower():
+            response = client.models.generate_content(model=model, contents=prompt)
+        else:
+            raise
     return response.text if getattr(response, "text", None) else "No answer returned."
 
 
@@ -417,7 +433,7 @@ def main():
         st.markdown('</div>', unsafe_allow_html=True)
         st.stop()
 
-    client = genai.Client(api_key=api_key)
+    client = genai.Client(api_key=api_key, http_options=genai_types.HttpOptions(timeout=45000))
 
     try:
         collection, row_count, chunk_count = build_collection(str(data_file))
