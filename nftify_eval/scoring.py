@@ -72,6 +72,8 @@ def retrieval_hit(results, gold_urls):
 
 
 def score_item(question, answer, results):
+    if answer.startswith("[model call failed"):
+        return {"outcome": "call_failed", "retrieval_hit": None}
     refused = abstained(answer)
     if question["type"] == "answerable":
         if refused:
@@ -101,6 +103,7 @@ def summarise(items):
         "wrongly_refused": count(answerable, "wrongly_refused"),
         "correctly_refused": count(unanswerable, "correctly_refused"),
         "unsupported_answer": count(unanswerable, "unsupported_answer"),
+        "call_failed": sum(r["outcome"] == "call_failed" for r in items),
         "retrieval_hits": len(hits),
         "correct_when_retrieved": sum(i["outcome"] == "correct" for i in hits),
         "correct_when_not_retrieved": sum(i["outcome"] == "correct" for i in answerable if not i["retrieval_hit"]),

@@ -103,3 +103,7 @@ def test_a_failed_call_does_not_stop_the_run():
     qs = load_questions()[:2]
     items = run(Flaky(), FakeIndex(qs), qs)
     assert len(items) == 2 and all("model call failed" in i["answer"] for i in items)
+
+
+def test_failed_call_is_its_own_outcome():
+    assert score_item(q_answerable(), "[model call failed: ServerError]", HIT)["outcome"] == "call_failed"
