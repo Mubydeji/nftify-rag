@@ -1,45 +1,24 @@
-# Streamlit deployment notes
+# Running Nftify on Streamlit
 
-This version uses **no sidebar setup UI**.
+The app has no setup screen. It reads the key and the pages from files.
 
-## What to do
-
-1. Add your API key to **Streamlit Secrets**:
+1. Add your key to Streamlit secrets:
 
 ```toml
 GEMINI_API_KEY = "your_api_key_here"
 ```
 
-2. Keep your JSONL file in the repo backend, either as:
+2. Keep the pages file in the repo as `nfti_pages.jsonl` or `data/nfti_pages.jsonl`.
 
-- `nfti_pages.jsonl`
-- `data/nfti_pages.jsonl`
-
-Recommended repo structure:
-
-```text
-.
-├── app.py
-├── requirements.txt
-├── nfti_pages.jsonl
-└── README_streamlit.md
-```
-
-## Local run
+## On your computer
 
 ```bash
 pip install -r requirements.txt
 streamlit run app.py
 ```
 
-## Streamlit Cloud
+## On Streamlit Cloud
 
-- Push `app.py`, `requirements.txt`, and `nfti_pages.jsonl` to GitHub.
-- In Streamlit app settings, add `GEMINI_API_KEY` under **Secrets**.
-- Redeploy.
+Push the repo to GitHub, add `GEMINI_API_KEY` under Secrets in the app settings, and redeploy.
 
-## Notes
-
-- The sidebar is collapsed by default.
-- The app will stop with a clear error if the secret or JSONL backend file is missing.
-- The app reads only from backend files now; there is no file uploader.
+The app stops with a clear message if the key or the pages file is missing.
